@@ -81,6 +81,8 @@ The primary domain entity is `Task`, mapped to the `tasks` table in PostgreSQL:
 - Description: Returns a list of all stored tasks.
 - Success Response: `200 OK`
 
+![Postman GET All Tasks](docs/postman-get-all-tasks.png)
+
 ### 3. Retrieve Task by ID
 - Endpoint: `GET /tasks/{id}`
 - Description: Fetches details for a specific task.
